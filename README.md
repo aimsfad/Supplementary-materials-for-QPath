@@ -1,1 +1,2 @@
-# Supplementary-materials-for-QPath
+# QPath core pilot replay
+Install pandas >= 2 and scipy. Run `python reproducibility/replay.py /path/to/private/export/csv` with the original research export. The script reconstructs the June 30, 2026 cutoff and links ratings to retained interactions. Expected aggregate output is provided. Participant-level pseudonymous data are not included; independent replay requires authorized access to the export. This script covers core counts, paired means and t-test, and LPQS summaries, not every manuscript statistic. The existing supplementary PDF provides additional protocol details.

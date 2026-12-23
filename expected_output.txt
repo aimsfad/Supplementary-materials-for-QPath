@@ -1,0 +1,6 @@
+Accounts, pre, post: 24 21 8
+Matched, means: 8 {'pre_score': 53.75, 'post_score': 83.75}
+Mean gain: 30.0
+Paired t: TtestResult(statistic=np.float64(2.5751852258368566), pvalue=np.float64(0.03672917159766296), df=np.int64(7))
+Interactions: 90 {'groq': 88, 'platform': 2}
+LPQS n, mean, all-midpoint: 42 3.3673809523809526 27
