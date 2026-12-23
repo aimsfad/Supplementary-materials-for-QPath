@@ -1,0 +1,78 @@
+main_app.py lines 539-558
+        log_ai_request_timing(student["id"], lesson["id"], "inline_ai_explain", task=focus, step=focus)
+        tutor = feedback_engine.generate_tutor_response(
+            task=f"Clarify this {focus} panel with one short explanation and one check question. Do not give a full solution.",
+            concept=", ".join(lesson.get("concepts", [])),
+            student_input=text,
+            student_profile=student_profile(student),
+            lesson_context={
+                **lesson,
+                "pedagogical_mode": "inline concept clarification",
+                "ai_use_policy": "Clarify, ask a check question, and avoid answer dumping.",
+            },
+        )
+        interaction_id = log_tutor_interaction(
+            student["id"],
+            "inline_lesson_support",
+            ", ".join(lesson.get("concepts", [])),
+            f"clarify_{focus}",
+            text,
+            tutor,
+            lesson_id=lesson["id"],
+
+main_app.py lines 1264-1272
+        profile = student_profile(student)
+        tutor = feedback_engine.generate_tutor_response(
+            task="Generate a personalized study plan",
+            concept="Adaptive quantum programming learning",
+            student_input="Generate a concise study plan based on the learner profile and weak concepts.",
+            student_profile=profile,
+            lesson_context={"recommended_lessons": recommended, "weak_concepts": weak, "response_language": plan_language},
+        )
+        log_tutor_interaction(
+
+main_app.py lines 1460-1470
+    )
+    support_modes = [
+        ("Ask me one question", "Ask one Socratic diagnostic question for this exact step. Do not give the answer."),
+        ("Give one hint", "Give one concise hint for this step only, without solving it."),
+        ("Check my explanation", "Evaluate my attempt: what is correct, what is missing, and one precise improvement."),
+        ("Explain this step", "Give a layered explanation of this step only: intuition, visual, Qiskit, result."),
+        ("Create practice", "Create one tiny practice item for this step and ask me to answer before showing a solution."),
+    ]
+    cols = st.columns(len(support_modes))
+    selected_mode = None
+    selected_instruction = None
+
+main_app.py lines 1486-1500
+        tutor = feedback_engine.generate_tutor_response(
+            task=f"{selected_mode}: {selected_instruction}",
+            concept=", ".join(lesson.get("concepts", [])),
+            student_input=attempt or f"Support me on {selected_step['label']} for {lesson.get('title','this lesson')}.",
+            student_profile=student_profile(student),
+            lesson_context={
+                **lesson,
+                "response_language": lang,
+                "selected_learning_step": selected_step,
+                "pedagogical_mode": "step-aware concept coaching",
+                "ai_use_policy": "Do not replace learner reasoning; scaffold with questions, hints, diagnosis, or limited explanation.",
+            },
+        )
+        interaction_id = log_tutor_interaction(
+            student["id"],
+
+main_app.py lines 2281-2294
+            tutor = feedback_engine.generate_tutor_response(
+                task=task,
+                concept=concept,
+                student_input=prompt,
+                student_profile=student_profile(student),
+                lesson_context={
+                    "source": "AI Tutor Lab",
+                    "response_language": tutor_language,
+                    "current_lesson": current_lesson,
+                    "chat_history": st.session_state[chat_key][-6:],
+                },
+            )
+        interaction_id = log_tutor_interaction(
+            student["id"], "ai_tutor_lab", concept, task, prompt, tutor, lesson_id=current_lesson_id, activity_id="free_tutor_chat"
