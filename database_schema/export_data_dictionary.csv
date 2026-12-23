@@ -1,0 +1,233 @@
+dataset,column,dtype,sensitivity,description
+progress_summary,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+progress_summary,academic_level,str,research_variable,"Reported academic level (for example Licence, Master, or PhD)."
+progress_summary,preferred_language,str,research_variable,Interface/content language selected by the learner.
+progress_summary,prior_python_level,int64,research_variable,Prior python level
+progress_summary,prior_quantum_level,int64,research_variable,Prior quantum level
+progress_summary,study_group,str,research_variable,Study-arm assignment or single-arm marker.
+progress_summary,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+progress_summary,last_login_at,str,research_variable,Last login at
+progress_summary,is_active,int64,research_variable,Is active
+progress_summary,pre_score,float64,research_variable,Pre-test score on the platform scale.
+progress_summary,post_score,float64,research_variable,Post-test score on the platform scale.
+progress_summary,completed_lessons,int64,research_variable,Completed lessons
+progress_summary,survey_done,int64,research_variable,Survey done
+progress_summary,ai_interactions,int64,research_variable,Number of logged AI tutor interactions.
+progress_summary,consent_done,int64,research_variable,Consent done
+progress_summary,pre_done,bool,research_variable,Pre done
+progress_summary,post_done,bool,research_variable,Post done
+progress_summary,learning_gain,float64,research_variable,"Post-test minus pre-test score, in percentage points."
+progress_summary,has_ai_interaction,bool,research_variable,Has ai interaction
+progress_summary,has_lesson_activity,bool,research_variable,Has lesson activity
+progress_summary,is_complete_case,bool,research_variable,Whether the participant completed the full study protocol.
+progress_summary,complete_case_missing,str,research_variable,Complete case missing
+progress_summary,progress_percent,float64,research_variable,Percentage of required learning-study steps completed.
+test_attempts,attempt_type,str,research_variable,Attempt type
+test_attempts,score,float64,research_variable,Score
+test_attempts,correct_count,int64,research_variable,Correct count
+test_attempts,total_count,int64,research_variable,Total count
+test_attempts,answers_json,str,research_variable,Answers json
+test_attempts,per_concept_json,str,research_variable,Per concept json
+test_attempts,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+test_attempts,locked,int64,research_variable,Locked
+test_attempts,app_version,str,research_variable,App version
+question_responses,attempt_type,str,research_variable,Attempt type
+question_responses,question_id,str,research_variable,Stable assessment-question identifier.
+question_responses,concept,str,research_variable,Concept
+question_responses,question_text,str,research_variable,Question text
+question_responses,selected_index,int64,research_variable,Selected index
+question_responses,selected_answer,str,research_variable,Selected answer
+question_responses,correct_index,int64,research_variable,Correct index
+question_responses,correct_answer,str,research_variable,Correct answer
+question_responses,is_correct,int64,research_variable,Whether the recorded answer was correct.
+question_responses,explanation,str,research_variable,Explanation
+question_responses,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+question_responses,cognitive_level,str,research_variable,Cognitive level
+question_responses,misconception_code,str,internal_identifier,Misconception code
+question_responses,misconception_label,str,research_variable,Misconception label
+question_responses,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+concept_scores,attempt_type,str,research_variable,Attempt type
+concept_scores,concept,str,research_variable,Concept
+concept_scores,percentage,float64,research_variable,Percentage
+concept_scores,correct,int64,research_variable,Correct
+concept_scores,total,int64,research_variable,Total
+lesson_reflections,lesson_id,str,research_variable,Stable lesson identifier.
+lesson_reflections,completed,int64,research_variable,Completed
+lesson_reflections,updated_at,str,research_variable,UTC timestamp recorded when the row was last updated.
+lesson_reflections,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+learner_attempts,id,object,research_variable,Id
+learner_attempts,student_id,object,direct_identifier,Student id
+learner_attempts,lesson_id,object,research_variable,Stable lesson identifier.
+learner_attempts,attempt_text,object,free_text_risk,Attempt text
+learner_attempts,support_mode,object,research_variable,Support mode
+learner_attempts,char_count,object,research_variable,Char count
+learner_attempts,word_count,object,research_variable,Word count
+learner_attempts,unique_word_count,object,research_variable,Unique word count
+learner_attempts,validation_status,object,research_variable,Validation status
+learner_attempts,created_at,object,research_variable,UTC timestamp recorded when the row/event was created.
+learner_attempts,updated_at,object,research_variable,UTC timestamp recorded when the row was last updated.
+learner_evidence_events,lesson_id,str,research_variable,Stable lesson identifier.
+learner_evidence_events,concept,str,research_variable,Concept
+learner_evidence_events,evidence_kind,str,research_variable,Evidence kind
+learner_evidence_events,outcome,str,research_variable,Outcome
+learner_evidence_events,independence_level,str,research_variable,Independence level
+learner_evidence_events,support_level,object,research_variable,Support level
+learner_evidence_events,source_type,str,research_variable,Source type
+learner_evidence_events,source_ref,str,research_variable,Source ref
+learner_evidence_events,metadata_json,str,research_variable,Metadata json
+learner_evidence_events,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+learner_evidence_events,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+ai_interactions,interaction_id,int64,research_variable,Identifier of an AI tutor interaction within the source system.
+ai_interactions,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+ai_interactions,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+ai_interactions,module,str,research_variable,Module
+ai_interactions,concept,str,research_variable,Concept
+ai_interactions,task,str,research_variable,Task
+ai_interactions,mode,str,research_variable,"AI support mode, such as external LLM or rule-based fallback."
+ai_interactions,provider,str,research_variable,AI service provider used for the interaction.
+ai_interactions,model,str,research_variable,Model identifier reported by the provider.
+ai_interactions,latency_ms,float64,research_variable,End-to-end response latency in milliseconds.
+ai_interactions,response_word_count,float64,research_variable,Number of words in the generated response.
+ai_interactions,student_input_language,str,research_variable,Student input language
+ai_interactions,response_language,str,research_variable,Response language
+ai_interactions,error_type,str,research_variable,Error type
+ai_interactions,is_fallback_used,int64,research_variable,Is fallback used
+ai_interactions,app_version,str,research_variable,App version
+ai_interactions,prompt_template_version,str,research_variable,Prompt template version
+ai_interactions,lesson_id,str,research_variable,Stable lesson identifier.
+ai_interactions,activity_id,str,research_variable,Activity id
+ai_interactions,adaptive_support_level,float64,research_variable,Adaptive support level
+ai_interactions,adaptive_support_mode,str,research_variable,Adaptive support mode
+ai_interactions,adaptive_support_confidence,float64,research_variable,Adaptive support confidence
+ai_interactions,adaptive_support_reason,str,research_variable,Adaptive support reason
+ai_interactions,student_usefulness_rating,object,research_variable,Student usefulness rating
+ai_interactions,student_ai_feedback,object,research_variable,Student ai feedback
+llm_evaluations,ai_interaction_id,int64,research_variable,Ai interaction id
+llm_evaluations,conceptual_accuracy,int64,research_variable,LPQS conceptual-accuracy criterion score.
+llm_evaluations,answer_relevance,int64,research_variable,LPQS answer-relevance criterion score.
+llm_evaluations,pedagogical_clarity,int64,research_variable,LPQS pedagogical-clarity criterion score.
+llm_evaluations,scaffolding_quality,int64,research_variable,LPQS scaffolding-quality criterion score.
+llm_evaluations,qiskit_alignment,int64,research_variable,LPQS Qiskit-alignment criterion score.
+llm_evaluations,reflection_support,int64,research_variable,LPQS reflection-support criterion score.
+llm_evaluations,personalization,int64,research_variable,LPQS personalization criterion score.
+llm_evaluations,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+llm_evaluations,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+llm_evaluations,module,str,research_variable,Module
+llm_evaluations,concept,str,research_variable,Concept
+llm_evaluations,task,str,research_variable,Task
+llm_evaluations,mode,str,research_variable,"AI support mode, such as external LLM or rule-based fallback."
+llm_evaluations,provider,str,research_variable,AI service provider used for the interaction.
+llm_evaluations,model,str,research_variable,Model identifier reported by the provider.
+llm_evaluations,interaction_created_at,str,research_variable,Interaction created at
+llm_evaluations,pedagogical_quality_score,float64,research_variable,Aggregate LPQS pedagogical quality score.
+llm_evaluation_summary,metric,str,research_variable,Metric
+llm_evaluation_summary,mean_score,float64,research_variable,Mean score
+llm_evaluation_summary,n,int64,research_variable,N
+surveys,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+surveys,responses_json,str,research_variable,Responses json
+surveys,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+consent_records,consent_version,str,research_variable,Consent version
+consent_records,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+consent_records,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+event_logs,actor_role,str,research_variable,Actor role
+event_logs,event_type,str,research_variable,Machine-readable event type recorded by the platform.
+event_logs,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+event_logs,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+concept_builder_events,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+concept_builder_events,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+concept_builder_events,actor_role,str,research_variable,Actor role
+concept_builder_events,event_type,str,research_variable,Machine-readable event type recorded by the platform.
+concept_builder_events,lesson_id,str,research_variable,Stable lesson identifier.
+concept_builder_events,source,str,research_variable,Source
+concept_builder_events,task,str,research_variable,Task
+concept_builder_events,step,str,research_variable,Step
+concept_builder_events,seconds_before_ai,float64,research_variable,Elapsed seconds between the learning action and AI request.
+concept_builder_events,interaction_id,object,research_variable,Identifier of an AI tutor interaction within the source system.
+concept_builder_events,quality,str,research_variable,Quality
+concept_builder_events,self_report,object,research_variable,Self report
+concept_builder_events,answer_length,object,research_variable,Answer length
+concept_builder_events,study_group,str,research_variable,Study-arm assignment or single-arm marker.
+concept_builder_events,builder_action,str,research_variable,Builder action
+learning_activity_events,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+learning_activity_events,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+learning_activity_events,actor_role,str,research_variable,Actor role
+learning_activity_events,event_type,str,research_variable,Machine-readable event type recorded by the platform.
+learning_activity_events,lesson_id,str,research_variable,Stable lesson identifier.
+learning_activity_events,source,str,research_variable,Source
+learning_activity_events,task,str,research_variable,Task
+learning_activity_events,step,str,research_variable,Step
+learning_activity_events,seconds_before_ai,float64,research_variable,Elapsed seconds between the learning action and AI request.
+learning_activity_events,interaction_id,object,research_variable,Identifier of an AI tutor interaction within the source system.
+learning_activity_events,quality,str,research_variable,Quality
+learning_activity_events,self_report,object,research_variable,Self report
+learning_activity_events,answer_length,object,research_variable,Answer length
+learning_activity_events,study_group,str,research_variable,Study-arm assignment or single-arm marker.
+ai_request_timing_parsed,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+ai_request_timing_parsed,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+ai_request_timing_parsed,actor_role,str,research_variable,Actor role
+ai_request_timing_parsed,event_type,str,research_variable,Machine-readable event type recorded by the platform.
+ai_request_timing_parsed,lesson_id,str,research_variable,Stable lesson identifier.
+ai_request_timing_parsed,source,str,research_variable,Source
+ai_request_timing_parsed,task,str,research_variable,Task
+ai_request_timing_parsed,step,str,research_variable,Step
+ai_request_timing_parsed,seconds_before_ai,float64,research_variable,Elapsed seconds between the learning action and AI request.
+ai_request_timing_parsed,interaction_id,object,research_variable,Identifier of an AI tutor interaction within the source system.
+ai_request_timing_parsed,quality,str,research_variable,Quality
+ai_request_timing_parsed,self_report,object,research_variable,Self report
+ai_request_timing_parsed,answer_length,object,research_variable,Answer length
+ai_request_timing_parsed,study_group,str,research_variable,Study-arm assignment or single-arm marker.
+student_research_journey,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+student_research_journey,study_group,str,research_variable,Study-arm assignment or single-arm marker.
+student_research_journey,animation_views,int64,research_variable,Animation views
+student_research_journey,simulator_opens,int64,research_variable,Simulator opens
+student_research_journey,simulator_completions,int64,research_variable,Simulator completions
+student_research_journey,quick_checks_answered,int64,research_variable,Quick checks answered
+student_research_journey,concept_builder_requests,int64,research_variable,Concept builder requests
+student_research_journey,visual_cards_generated,int64,research_variable,Visual cards generated
+student_research_journey,ai_timing_events,int64,research_variable,Ai timing events
+student_research_journey,mean_seconds_before_ai,float64,research_variable,Mean seconds before ai
+paired_scores,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+paired_scores,academic_level,str,research_variable,"Reported academic level (for example Licence, Master, or PhD)."
+paired_scores,preferred_language,str,research_variable,Interface/content language selected by the learner.
+paired_scores,prior_python_level,int64,research_variable,Prior python level
+paired_scores,prior_quantum_level,int64,research_variable,Prior quantum level
+paired_scores,study_group,str,research_variable,Study-arm assignment or single-arm marker.
+paired_scores,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+paired_scores,last_login_at,str,research_variable,Last login at
+paired_scores,is_active,int64,research_variable,Is active
+paired_scores,pre_score,float64,research_variable,Pre-test score on the platform scale.
+paired_scores,post_score,float64,research_variable,Post-test score on the platform scale.
+paired_scores,completed_lessons,int64,research_variable,Completed lessons
+paired_scores,survey_done,int64,research_variable,Survey done
+paired_scores,ai_interactions,int64,research_variable,Number of logged AI tutor interactions.
+paired_scores,consent_done,int64,research_variable,Consent done
+paired_scores,pre_done,bool,research_variable,Pre done
+paired_scores,post_done,bool,research_variable,Post done
+paired_scores,learning_gain,float64,research_variable,"Post-test minus pre-test score, in percentage points."
+paired_scores,has_ai_interaction,bool,research_variable,Has ai interaction
+paired_scores,has_lesson_activity,bool,research_variable,Has lesson activity
+paired_scores,is_complete_case,bool,research_variable,Whether the participant completed the full study protocol.
+paired_scores,complete_case_missing,str,research_variable,Complete case missing
+paired_scores,progress_percent,float64,research_variable,Percentage of required learning-study steps completed.
+paper_summary,n_participants,int64,research_variable,N participants
+paper_summary,n_complete_cases,int64,research_variable,N complete cases
+paper_summary,n_paired_pre_post,int64,research_variable,N paired pre post
+paper_summary,mean_pre,float64,research_variable,Mean pre
+paper_summary,mean_post,float64,research_variable,Mean post
+paper_summary,mean_gain,float64,research_variable,Mean gain
+group_summary,study_group,str,research_variable,Study-arm assignment or single-arm marker.
+group_summary,participants,int64,research_variable,Participants
+group_summary,pre_score,float64,research_variable,Pre-test score on the platform scale.
+group_summary,post_score,float64,research_variable,Post-test score on the platform scale.
+group_summary,learning_gain,float64,research_variable,"Post-test minus pre-test score, in percentage points."
+group_summary,progress_percent,float64,research_variable,Percentage of required learning-study steps completed.
+group_summary,ai_interactions,float64,research_variable,Number of logged AI tutor interactions.
+survey_item_scores,participant_code,str,research_variable,Stable pseudonymous participant code used to link datasets.
+survey_item_scores,created_at,str,research_variable,UTC timestamp recorded when the row/event was created.
+survey_item_scores,survey_scaffolding_clarity,int64,research_variable,Survey scaffolding clarity
+survey_item_scores,survey_qiskit_examples,int64,research_variable,Survey qiskit examples
+survey_item_scores,survey_ai_feedback,int64,research_variable,Survey ai feedback
+survey_item_scores,survey_exercise_generation,int64,research_variable,Survey exercise generation
+survey_item_scores,survey_reflection_prompts,int64,research_variable,Survey reflection prompts
+survey_item_scores,survey_overreliance_awareness,int64,research_variable,Survey overreliance awareness
+survey_item_scores,survey_usability,int64,research_variable,Survey usability
